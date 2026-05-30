@@ -8,6 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-propertyTheka.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-propertyTheka.a */; };
+		FA000001A000000000000001 /* Geist-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA000002A000000000000001 /* Geist-Regular.ttf */; };
+		FA000001A000000000000002 /* Geist-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA000002A000000000000002 /* Geist-Medium.ttf */; };
+		FA000001A000000000000003 /* Geist-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA000002A000000000000003 /* Geist-SemiBold.ttf */; };
+		FA000001A000000000000004 /* InstrumentSerif-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA000002A000000000000004 /* InstrumentSerif-Regular.ttf */; };
+		FA000001A000000000000005 /* InstrumentSerif-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA000002A000000000000005 /* InstrumentSerif-Italic.ttf */; };
+		FA000001A000000000000006 /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA000002A000000000000006 /* JetBrainsMono-Regular.ttf */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
@@ -23,6 +29,12 @@
 		5DCACB8F33CDC322A6C60F78 /* libPods-propertyTheka.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-propertyTheka.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = propertyTheka/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = propertyTheka/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FA000002A000000000000001 /* Geist-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Geist-Regular.ttf"; path = "propertyTheka/Geist-Regular.ttf"; sourceTree = "<group>"; };
+		FA000002A000000000000002 /* Geist-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Geist-Medium.ttf"; path = "propertyTheka/Geist-Medium.ttf"; sourceTree = "<group>"; };
+		FA000002A000000000000003 /* Geist-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Geist-SemiBold.ttf"; path = "propertyTheka/Geist-SemiBold.ttf"; sourceTree = "<group>"; };
+		FA000002A000000000000004 /* InstrumentSerif-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "InstrumentSerif-Regular.ttf"; path = "propertyTheka/InstrumentSerif-Regular.ttf"; sourceTree = "<group>"; };
+		FA000002A000000000000005 /* InstrumentSerif-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "InstrumentSerif-Italic.ttf"; path = "propertyTheka/InstrumentSerif-Italic.ttf"; sourceTree = "<group>"; };
+		FA000002A000000000000006 /* JetBrainsMono-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "JetBrainsMono-Regular.ttf"; path = "propertyTheka/JetBrainsMono-Regular.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -46,6 +58,12 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				FA000002A000000000000001 /* Geist-Regular.ttf */,
+				FA000002A000000000000002 /* Geist-Medium.ttf */,
+				FA000002A000000000000003 /* Geist-SemiBold.ttf */,
+				FA000002A000000000000004 /* InstrumentSerif-Regular.ttf */,
+				FA000002A000000000000005 /* InstrumentSerif-Italic.ttf */,
+				FA000002A000000000000006 /* JetBrainsMono-Regular.ttf */,
 			);
 			name = propertyTheka;
 			sourceTree = "<group>";
@@ -159,6 +177,12 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				FA000001A000000000000001 /* Geist-Regular.ttf in Resources */,
+				FA000001A000000000000002 /* Geist-Medium.ttf in Resources */,
+				FA000001A000000000000003 /* Geist-SemiBold.ttf in Resources */,
+				FA000001A000000000000004 /* InstrumentSerif-Regular.ttf in Resources */,
+				FA000001A000000000000005 /* InstrumentSerif-Italic.ttf in Resources */,
+				FA000001A000000000000006 /* JetBrainsMono-Regular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

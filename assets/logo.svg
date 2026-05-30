@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background: ink black — iOS/Android clip to their own mask shape -->
+  <rect width="1024" height="1024" fill="#0A0A0A"/>
+
+  <!-- Chimney (above roof) -->
+  <rect x="688" y="258" width="58" height="162" fill="#FAFAF9"/>
+
+  <!-- Roof — isosceles triangle, apex at vertical 1/6 -->
+  <polygon points="512,168 128,512 896,512" fill="#FAFAF9"/>
+
+  <!-- House body — starts slightly behind roof base to seal the join -->
+  <rect x="210" y="488" width="604" height="368" fill="#FAFAF9"/>
+
+  <!-- Door cutout -->
+  <rect x="426" y="626" width="160" height="230" rx="12" fill="#0A0A0A"/>
+
+  <!-- Left window cutout -->
+  <rect x="258" y="554" width="120" height="118" rx="10" fill="#0A0A0A"/>
+
+  <!-- Right window cutout -->
+  <rect x="640" y="554" width="120" height="118" rx="10" fill="#0A0A0A"/>
+
+</svg>

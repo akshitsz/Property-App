@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Property Theka native splash — shown before React Native JS loads -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Warm off-white canvas matching bg1 (#FAFAF9) -->
+    <item>
+        <color android:color="#FAFAF9"/>
+    </item>
+
+    <!-- Ink dot — brand mark, centered -->
+    <item android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="#0A0A0A"/>
+            <size android:width="10dp" android:height="10dp"/>
+        </shape>
+    </item>
+
+</layer-list>
